@@ -1,0 +1,4 @@
+interface:
+  display_name: "乐队扒谱"
+  short_description: "从录音听写到 Guitar Pro 总谱、简谱与排练分谱"
+  default_prompt: "用 $band-transcribe 按我们乐队的编制扒这份录音，做一套带歌词、和弦级数和人声简谱的排练谱。"
